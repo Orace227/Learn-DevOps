@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "you-build-it": {
+      "source": {
+        "source": "github",
+        "repo": "Orace227/you-build-it"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "you-build-it@you-build-it": true
+  }
+}
